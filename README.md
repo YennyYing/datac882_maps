@@ -6,6 +6,11 @@ These functions were written from scratch to deepen understanding of Python’s 
 
 This project demonstrates how common Python behaviors can be reconstructed manually, providing insight into how higher-order utilities operate behind the scenes.
 
+
+**Maps:** 
+
+<img src="https://github.com/YennyYing/datac882_maps/blob/main/maps.png">
+
 ## Author
 Yuan Ying  
 
